@@ -1,2 +1,0 @@
-Put your MP3, M4A, AAC, FLAC, WAV, OGG, WEBM, MP4, or .opus audio files in this folder.
-Musician converts supported files to .opus and plays the .opus files in a continuous loop.
