@@ -1,0 +1,18 @@
+{
+  "name": "musician-discord-bot",
+  "version": "1.0.0",
+  "description": "A 24/7 Discord voice-channel music player with automatic MP3-to-Opus conversion and endless looping.",
+  "private": false,
+  "license": "MIT",
+  "main": "index.js",
+  "engines": { "node": ">=22.12.0" },
+  "scripts": {
+    "start": "node index.js",
+    "check": "node --check index.js && node --check looper.js && node --check library.js"
+  },
+  "dependencies": {
+    "@discordjs/voice": "^0.19.2",
+    "discord.js": "^14.28.0",
+    "ffmpeg-static": "^5.3.0"
+  }
+}
